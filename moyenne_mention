@@ -1,0 +1,27 @@
+#include <stdio.h>
+#include <stdlib.h>
+
+int main()
+{
+    double note1 = 0;
+    double note2 = 0;
+    double note3 = 0;
+    printf("veuillez entrez les trois notes");
+    scanf("%lf%lf%lf", &note1, &note2, &note3);
+    double  noteT = note1 + note2 + note3;
+    double moyenne = (noteT / 3);
+    if (moyenne > 0 && moyenne < 10) {
+        printf("le candidat a echoue");
+    } else if (moyenne >= 10 && moyenne <= 11.99) {
+        printf("mention passable");
+    } else if (moyenne > 11.99 && moyenne <= 13.99) {
+        printf("mention assez bien");
+    } else if (moyenne > 13.99 && moyenne <= 16.99) {
+        printf("mention bien");
+    } else if (moyenne > 16.99 && moyenne < 20) {
+        printf("mention excellent");
+    } else {
+        printf("moyenne invalide");
+    }
+    return 0;
+}
